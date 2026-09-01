@@ -99,6 +99,17 @@ Nota: Si rebeca está entrenando a pepita y se le pide nuevamente que entrene a 
 
 Teniendo en cuenta tu solución del problema, respondé las preguntas siguientes:
 1. ¿Qué métodos son consultas y cuáles son órdenes?
+   Consultas:
+      necesitaDescansar()
+      aporteCalorico()
+      cenas()
+   Ordenes:
+      volar(metros)
+      descansar()
+      comer(alimento)
+      ave(_ave)
+      alimentar(alimento)
+      entrenar(_ave)
 2. En cuanto a cada situación que manifiesta polimorfismo:
    
    a. ¿Cuál es el mensaje polimórfico y quién lo envía?
@@ -107,3 +118,12 @@ Teniendo en cuenta tu solución del problema, respondé las preguntas siguientes
    
    d. ¿Qué objetos implementan ese tipo?
 
+   Alimentos:
+               a. El mensaje es aporteCalorico() y lo envian pepita y pepon
+               b. Alimento
+               c. Alpiste y manzana
+
+   Aves:       
+               a. El mensaje es comer(alimento) y lo envía Rebeca
+               b. Ave
+               c. Pepita y Pepon
